@@ -106,3 +106,11 @@ http://<server-ip>/aiws-weather-parser/clear_cache.php
 ### Table Casing
 Ensure MySQL table casing matches exactly. The default tables are:
 *   `weather_system_entries` (or `Weather_System_Entries` depending on SQL collation).
+---
+
+## 👥 Team
+
+Built during an internship at the India Meteorological Department (IMD), 2026, by:
+
+- Suyash Singh
+- Tejas Ajmera
